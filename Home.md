@@ -1,4 +1,4 @@
-Áo đồng phục lớp có cổ là mẫu áo nhận được sự yêu thích và quan tâm của rất nhiều tập thể lớp trong thời gian gần đây. Mẫu áo này không chỉ đẹp mà còn rất tiện dụng và dễ phối đồ. Xưởng in đồng phục xin giới thiệu đến bạn [https://github.com/Dongphucmientrung/mauaodongphuclopcoco/wiki/_new](https://dongphucmientrung.vn/ao-dong-phuc-lop-co-co.aspx) nhé  
+Áo đồng phục lớp có cổ hiện là kiểu áo rất được ưa chuộng trong thời gian gần đây. Nếu bạn đang tìm kiếm một mẫu áo có cố phù hợp với tập thể mình thì cùng tham khảo top [https://github.com/Dongphucmientrung/mauaodongphuclopcoco/wiki/Home/_edit](https://dongphucmientrung.vn/ao-dong-phuc-lop-co-co.aspx) qua bài viết dưới đây nhé!
 
 **Vì Sao Nên Chọn Áo Đồng Phục Lớp Có Cổ**
 
